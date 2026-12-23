@@ -1,4 +1,4 @@
-# Content Desk: Multi-Step Content Agent
+# NEXLEVR - Content Desk: Multi-Step Content Agent
 
 Content Desk is a local web application in which four agents (Planner, Researcher, Writer, and Reviewer) work in sequence to produce a weekly content pack for a brand. It is written in Python and runs on a local model through Ollama (`qwen3.5:2b`).
 
@@ -152,3 +152,5 @@ The tests use a simulated model and simulated research results, so they do not r
 - Wikipedia is a starting point and should not be treated as an authoritative source for health claims.
 - Output quality is limited by the small size of the model.
 - Review all content and sources before publishing.
+
+@nexlevr
