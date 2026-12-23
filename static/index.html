@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Content Desk</title><link rel="stylesheet" href="style.css"></head><body>
+<header><strong>Content Desk</strong><span id="health">Checking Ollama…</span></header>
+<main>
+<aside>
+<h1>This week’s content pack</h1>
+<p>One blog draft, three social posts and a newsletter, with every claim checked against a source.</p>
+<label for="topic">Topic</label><input id="topic" value="cold brew tea" maxlength="120">
+<label class="check"><input type="checkbox" id="audit" checked> Plant a fake claim to test the reviewer</label>
+<button id="go">Create content pack</button>
+<p id="message" role="status"></p>
+<ol id="stages"><li data-s="planner">Planner</li><li data-s="researcher">Researcher</li><li data-s="writer">Writer</li><li data-s="reviewer">Reviewer</li></ol>
+</aside>
+<section>
+<nav><button data-t="pack" class="on">Content</button><button data-t="catches">Reviewer catches</button><button data-t="logs">Tool calls</button><button data-t="sources">Sources</button><button id="download" disabled>Download .md</button></nav>
+<div id="view"></div>
+</section>
+</main><script src="app.js"></script></body></html>

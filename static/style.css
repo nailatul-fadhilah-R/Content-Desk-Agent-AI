@@ -1,0 +1,33 @@
+:root{--ink:#14302b;--paper:#fff;--mist:#eef3f1;--line:#cbd9d5;--leaf:#1f6f5c;--mark:#ffe27a;--alert:#a62c2c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--mist);color:var(--ink);font:16px/1.6 "Segoe UI",system-ui,sans-serif}
+header{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 28px;background:var(--ink);color:#fff}
+main{display:grid;grid-template-columns:320px minmax(0,1fr);gap:28px;max-width:1200px;margin:auto;padding:28px}
+h1{font:600 2rem/1.2 Georgia,serif;margin:0 0 8px}
+label{display:block;margin:16px 0 4px;font-weight:600}
+input:not([type=checkbox]){width:100%;padding:11px;border:1px solid var(--line);border-radius:6px;font:inherit}
+.check{font-weight:400}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid #e0a800;outline-offset:2px}
+#go{width:100%;margin-top:16px;padding:12px;border-radius:6px;background:var(--leaf);color:#fff;font-weight:600}
+button:disabled{opacity:.45;cursor:default}
+#message{color:var(--alert)}
+#stages{padding-left:20px}
+#stages li{padding:6px 0;color:#667c77}
+#stages li.active{color:var(--ink);font-weight:700;background:linear-gradient(transparent 55%,var(--mark) 55%)}
+#stages li.done{color:var(--leaf)}
+section{background:var(--paper);border:1px solid var(--line);border-radius:4px;min-height:520px}
+nav{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:0 12px}
+nav button{padding:14px 12px;border-bottom:3px solid transparent}
+nav button.on{border-color:var(--leaf);font-weight:700}
+#download{margin-left:auto}
+#view{padding:28px}
+article{max-width:70ch;padding-bottom:24px;margin-bottom:24px;border-bottom:1px solid var(--line)}
+h2{font:600 1.3rem Georgia,serif;margin:0 0 10px}
+.text{white-space:pre-wrap;overflow-wrap:anywhere}
+mark{background:var(--mark)}
+.catch{border-left:4px solid var(--alert);padding-left:14px;margin-bottom:18px}
+details{border-bottom:1px solid var(--line);padding:8px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--mist);padding:12px;font-size:13px}
+a{color:var(--leaf)}
+@media(max-width:800px){main{grid-template-columns:1fr;padding:16px}#view{padding:18px}}
